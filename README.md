@@ -90,7 +90,7 @@ fail-closed, 13 негативных проб — `make audit-neg`); живая 
   (топ-100 GitHub: 40 агентских репо, 0 на уровне процессов), демо-прогоны
   витков 5–11, agrypctl, бенчмарк против сверстников, конверты ed25519,
   архитектура, дорожная карта;
-- [CONSTITUTION.md](CONSTITUTION.md) — конституция репо: 16 статей,
+- [CONSTITUTION.md](CONSTITUTION.md) — конституция репо: 15 статей,
   каждая снабжена командой проверки;
 - [docs/spec/ROADMAP.md](docs/spec/ROADMAP.md) и [tasks/open/](tasks/open/README.md) —
   витки и очередь воли (норма НОУС);
