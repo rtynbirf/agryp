@@ -140,4 +140,4 @@ jobs:
     name: canonical — канон клетки из cell-swarm (verify fail-closed)
     permissions:
       contents: read
-    uses: rtynbirf/cell-swarm/.github/workflows/cell-canonical.yml@7f7905043d42bd468376375954b3c7353725f178
+    uses: rtynbirf/cell-swarm/.github/workflows/cell-canonical.yml@a876c0b7c7270de2358c8447a9d06492a5e882be
