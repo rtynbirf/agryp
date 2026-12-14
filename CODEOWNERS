@@ -1,0 +1,3 @@
+# CODEOWNERS тела «agryp» — владельцы обязательны к ревью
+*       @rtynbirf
+/.github/  @rtynbirf
